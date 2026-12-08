@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Request service | ARS Mechanical</title>
+<meta name="description" content="Request HVAC service or a maintenance agreement.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ribbon"><strong>Preview concept</strong> prepared by Sparkit for ARS Mechanical. Not the official ARS Mechanical website.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="head-row">
+      <a class="brand" href="index.html"><span class="wordmark">ARS Mechanical<small>Commercial HVAC &middot; Since 2002</small></span></a>
+      <a class="head-call" href="tel:+17707601533">Call 770-760-1533</a>
+    </div>
+    <ul class="nav"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects &amp; about</a></li><li><a href="contact.html" aria-current="page">Request service</a></li></ul>
+  </div>
+</header>
+<main>
+
+<section class="block"><div class="wrap">
+  <h1>Request service</h1>
+  <p class="section-intro">For an emergency, call the office at <a href="tel:+17707601533">770-760-1533</a>. Technicians are dispatched 24/7 for emergency requests.</p>
+  <div class="cols" style="margin-top:20px">
+    <form class="request" action="#" method="post">
+      <label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
+      <label for="co">Company or facility</label><input id="co" name="company" autocomplete="organization">
+      <label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
+      <label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required>
+      <label for="a">Site address</label><input id="a" name="address" autocomplete="street-address">
+      <label for="t">What do you need?</label>
+      <select id="t" name="type"><option value="">Choose one</option><option>Emergency repair</option><option>Maintenance agreement</option><option>Analysis and testing</option><option>New construction or retrofit</option><option>Something else</option></select>
+      <label for="eq">Equipment (if known)</label><input id="eq" name="equipment" placeholder="For example: chiller, rooftop unit, boiler">
+      <label for="d">Details</label><textarea id="d" name="details"></textarea>
+      <button class="btn btn-dark" type="submit" style="width:100%;cursor:pointer">Send request</button>
+      <p class="form-note" style="margin-top:10px">Preview only: this form is not connected.</p>
+    </form>
+    <div>
+      <h3>Office</h3>
+      <ul class="contact-list">
+        <li><b>Phone</b><a href="tel:+17707601533">770-760-1533</a></li>
+        <li><b>Fax</b>770-760-0266</li>
+        <li><b>Email</b><a href="mailto:info@arsmechanical.com">info@arsmechanical.com</a></li>
+        <li><b>Address</b>7195 Turner Hill Road North, Lithonia, GA 30058</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>ARS Mechanical, LLC</b><br>7195 Turner Hill Road North, Lithonia, GA 30058</p>
+    <p>Office <a href="tel:+17707601533">770-760-1533</a> &middot; Fax 770-760-0266 &middot; <a href="mailto:info@arsmechanical.com">info@arsmechanical.com</a></p>
+    <p>&copy; 2026 ARS Mechanical, LLC</p>
+  </div>
+</footer>
+<div class="callbar"><a class="c1" href="tel:+17707601533">Call now</a><a class="c2" href="contact.html">Request service</a></div>
+<script>
+document.querySelectorAll('form.request').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var n=f.querySelector('.form-note');n.textContent='This is a preview. The form is not connected yet, so nothing was sent. Please call 770-760-1533.';n.style.fontWeight='700';});});
+</script>
+</body>
+</html>
