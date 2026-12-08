@@ -298,3 +298,4 @@ body.imp-on .imp-badge{display:block}
   .bar{left:auto;right:24px;width:420px}
   .imp-sheet{left:auto;right:24px;bottom:24px;width:420px;border-radius:24px}
 }
+a[href^="tel:"]{white-space:nowrap}
