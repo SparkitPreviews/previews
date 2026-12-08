@@ -2,69 +2,122 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f2a19">
 <title>Free estimate | Fox Fence Company</title>
 <meta name="description" content="Request a free, no-obligation on-site fence estimate.">
+<link rel="preload" href="fonts/inter-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<div class="ribbon"><strong>Preview concept</strong> prepared by Sparkit for Fox Fence Company. Not the official Fox Fence Company website.</div>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <div class="head-row">
-      <a class="brand" href="index.html"><img src="img/logo.png" alt="Fox Fence Company logo"></a>
-      <a class="head-call" href="tel:+17709755858">Call 770-975-5858</a>
+<body class="no-js">
+<div class="ribbon"><b>Preview concept</b> by Sparkit for Fox Fence Company. Not the official Fox Fence Company website.</div>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/logo.png" alt="Fox Fence Company" width="120" height="46"></a>
+    <nav class="desk-nav" aria-label="Main"><a href="index.html">Home</a><a href="fences.html">Fences &amp; gates</a><a href="about.html">About &amp; FAQ</a><a href="estimate.html" aria-current="page">Free estimate</a></nav>
+    <div class="hdr-actions">
+      <a class="icon-btn call" href="tel:+17709755858" aria-label="Call 770-975-5858"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span></a>
+      <button class="icon-btn menu" type="button" data-open-menu aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-    <ul class="nav"><li><a href="index.html">Home</a></li><li><a href="fences.html">Fences &amp; gates</a></li><li><a href="about.html">About &amp; FAQ</a></li><li><a href="estimate.html" aria-current="page">Free estimate</a></li></ul>
   </div>
 </header>
+<div class="drawer" aria-hidden="true"><nav aria-label="Menu"><button class="close" type="button" aria-label="Close menu">&times;</button><a href="index.html">Home</a><a href="fences.html">Fences &amp; gates</a><a href="about.html">About &amp; FAQ</a><a href="estimate.html" aria-current="page">Free estimate</a><a class="icon-btn d-call" href="tel:+17709755858"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call 770-975-5858</a></nav></div>
 <main>
 
-<section class="block"><div class="wrap">
-  <h1>Free on-site estimate</h1>
-  <p class="section-intro">Tell us about your project and we will set up a visit. Prefer to talk? Call <a href="tel:+17709755858">770-975-5858</a>.</p>
-  <div class="cols" style="margin-top:20px">
-    <form class="request" action="#" method="post">
-      <label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
-      <label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
-      <label for="p">Best phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required>
-      <label for="p2">Alternate phone</label><input id="p2" name="phone2" type="tel">
-      <label for="s">Street address</label><input id="s" name="street" autocomplete="street-address">
-      <label for="c">City</label><input id="c" name="city" autocomplete="address-level2">
-      <label for="z">Zip</label><input id="z" name="zip" inputmode="numeric" autocomplete="postal-code">
-      <label for="sd">Subdivision</label><input id="sd" name="subdivision">
-      <label for="t">Type of fence</label>
-      <select id="t" name="type"><option value="">Choose one</option><option>Wood</option><option>Vinyl (PVC)</option><option>Chain link</option><option>Ornamental / aluminum</option><option>Gate, arbor or pergola</option><option>Commercial</option><option>Not sure yet</option></select>
-      <label for="h">How did you hear about us?</label><input id="h" name="heard">
-      <label for="i">Anything we should know?</label><textarea id="i" name="instructions"></textarea>
-      <button class="btn btn-dark" type="submit" style="width:100%;cursor:pointer">Request my free estimate</button>
-      <p class="form-note" style="margin-top:10px">Preview only: this form is not connected.</p>
-    </form>
-    <div>
-      <h3>Contact</h3>
-      <ul class="contact-list">
-        <li><b>Phone</b><a href="tel:+17709755858">770-975-5858</a></li>
-        <li><b>Fax</b>770-427-4449</li>
-        <li><b>Email</b><a href="mailto:ffc@foxfenceco.com">ffc@foxfenceco.com</a></li>
-        <li><b>Address</b>131 Holt Dr, Acworth, GA 30101</li>
-        <li><b>We accept</b>Checks, cash, Visa, MasterCard, Discover</li>
-      </ul>
+<section class="phero"><img class="bg" src="img/vinyl-privacy.jpg" alt=""><div class="wrap">
+  <span class="kicker light">Free, no obligation</span><h1>Book your free on-site estimate.</h1>
+  <p>Tell us a little about the project. Prefer to talk? <a href="tel:+17709755858" style="color:#fff;font-weight:800">Call 770-975-5858</a>.</p>
+</div></section>
+<section class="sec"><div class="wrap formwrap">
+  <form class="request form-card rv" id="e-form" action="#" method="post" data-msg="This is a preview. The form is not connected, so nothing was sent. Please call 770-975-5858.">
+    <div class="progress"><i class="on"></i><i></i><i></i></div>
+    <span class="lbl">What kind of fence?</span>
+    <div class="choice"><label><input type="radio" name="type" value="Wood" data-step><span>Wood</span></label><label><input type="radio" name="type" value="Vinyl" data-step><span>Vinyl</span></label><label><input type="radio" name="type" value="Chain link" data-step><span>Chain link</span></label><label><input type="radio" name="type" value="Ornamental" data-step><span>Ornamental</span></label><label><input type="radio" name="type" value="Gate, arbor or pergola" data-step><span>Gate, arbor or pergola</span></label><label><input type="radio" name="type" value="Not sure yet" data-step><span>Not sure yet</span></label></div>
+    <label class="lbl" for="n">Your name</label><input type="text" id="n" name="name" autocomplete="name" required data-step>
+    <div class="row2"><div><label class="lbl" for="p">Best phone</label><input type="tel" id="p" name="phone" autocomplete="tel" required data-step></div>
+    <div><label class="lbl" for="e">Email</label><input type="email" id="e" name="email" autocomplete="email" required data-step></div></div>
+    <label class="lbl" for="s">Street address</label><input type="text" id="s" name="street" autocomplete="street-address" data-step>
+    <div class="row2"><div><label class="lbl" for="c">City</label><input type="text" id="c" name="city" autocomplete="address-level2"></div>
+    <div><label class="lbl" for="z">Zip</label><input type="text" id="z" name="zip" inputmode="numeric" autocomplete="postal-code"></div></div>
+    <label class="lbl" for="sd">Subdivision (helps us check HOA rules)</label><input type="text" id="sd" name="subdivision" data-step>
+    <label class="lbl" for="i">Anything we should know?</label><textarea id="i" name="instructions" placeholder="Gate needs, pets, slope, timing"></textarea>
+    <label class="lbl" for="h">How did you hear about us?</label><input type="text" id="h" name="heard">
+    <button class="btn btn-primary" type="submit" style="width:100%;margin-top:18px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Request my free estimate</button>
+    <p class="form-note">Preview only: this form is not connected.</p>
+  </form>
+  <div class="rv" id="e-next" style="margin-top:28px">
+    <span class="kicker">What happens next</span><h2 style="font-size:1.7rem">Here is what to expect.</h2>
+    <div class="timeline" style="margin-top:14px">
+      <div class="tl"><span class="n">1</span><div><h3>We visit</h3><p>A salesperson looks at your yard, codes, HOA rules and budget.</p></div></div>
+      <div class="tl"><span class="n">2</span><div><h3>We measure</h3><p>The job is measured on site.</p></div></div>
+      <div class="tl"><span class="n">3</span><div><h3>You get a proposal</h3><p>Written, with a sketch, before we leave.</p></div></div>
+    </div>
+    <div class="contact-tiles">
+      <a class="ctile" href="tel:+17709755858"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Call, a person answers</small><b>770-975-5858</b></span></a>
+      <a class="ctile" href="mailto:ffc@foxfenceco.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg></span><span><small>Email</small><b>ffc@foxfenceco.com</b></span></a>
+      <div class="ctile"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Office</small><b>131 Holt Dr, Acworth, GA 30101</b></span></div>
     </div>
   </div>
 </div></section>
 
 </main>
-<footer class="site-footer">
+<footer class="foot">
   <div class="wrap">
-    <p><b>Fox Fence Company</b><br>131 Holt Dr, Acworth, GA 30101</p>
-    <p>Phone <a href="tel:+17709755858">770-975-5858</a> &middot; Fax 770-427-4449 &middot; <a href="mailto:ffc@foxfenceco.com">ffc@foxfenceco.com</a></p>
-    <p>&copy; 2026 Fox Fence Company</p>
+    <div class="fgrid">
+      <div><b style="font-size:1.15rem">Fox Fence Company</b><p style="margin-top:8px">Family owned and operated since 1990. Residential and commercial fences, gates, arbors and pergolas across Metro Atlanta.</p></div>
+      <div><b>Visit</b><p style="margin-top:8px">131 Holt Dr, Acworth, GA 30101</p></div>
+      <div><b>Contact</b><p style="margin-top:8px"><a href="tel:+17709755858">770-975-5858</a><br>Fax 770-427-4449<br><a href="mailto:ffc@foxfenceco.com">ffc@foxfenceco.com</a></p></div>
+    </div>
+    <p class="copy">&copy; 2026 Fox Fence Company</p>
   </div>
 </footer>
-<div class="callbar"><a class="c1" href="tel:+17709755858">Call now</a><a class="c2" href="estimate.html">Free estimate</a></div>
+<div class="bar"><a class="b1" href="tel:+17709755858"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call</a><a class="b2" href="estimate.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Free estimate</a></div>
+<script>window.IMPACT=[{"id": "e-form", "t": "A request form built for thumbs", "today": "One long form with a fence-type dropdown and a &ldquo;please enter any two digits&rdquo; spam check.", "now": "Tap-to-choose fence type, the right phone and email keyboards, a progress bar, and the same details your office uses (fence type, subdivision).", "why": "Every fiddly step on a phone loses some people halfway. A form that is quick to finish means more completed requests, and the office still gets what it needs to plan the visit."}, {"id": "e-next", "t": "No guessing what happens next", "today": "The request page does not say what happens after you send it.", "now": "A short &ldquo;what happens next&rdquo; with the visit, the measuring and the written proposal.", "why": "A clear next step removes doubt, so fewer people stop before pressing Send, and they pick up when your office calls back."}];</script>
 <script>
-document.querySelectorAll('form.request').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var n=f.querySelector('.form-note');n.textContent='This is a preview. The form is not connected yet, so nothing was sent. Please call 770-975-5858.';n.style.fontWeight='700';});});
+(function(){
+var d=document,b=d.body;b.classList.remove('no-js');
+var rb=d.querySelector('.ribbon'),h=d.querySelector('.hdr'),bar=d.querySelector('.bar'),hero=d.querySelector('.hero,.phero');
+function place(){var y=window.scrollY,rh=rb?rb.offsetHeight:0;if(!h.classList.contains('solid'))h.style.top=rh+'px';
+ if(y>rh+40){h.classList.add('solid');h.style.top='0'}else{h.classList.remove('solid');h.style.top=rh+'px'}
+ var lim=hero?hero.offsetHeight*0.6:200;if(y>lim)bar.classList.add('show');else bar.classList.remove('show');}
+window.addEventListener('scroll',place,{passive:true});window.addEventListener('resize',place);place();
+var dr=d.querySelector('.drawer');d.querySelectorAll('[data-open-menu]').forEach(function(x){x.addEventListener('click',function(){dr.classList.add('open')})});
+dr.addEventListener('click',function(e){if(e.target===dr||e.target.closest('.close'))dr.classList.remove('open')});
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var sl=d.querySelectorAll('.hero .slides img');if(sl.length>1&&!rm){var k=0;setInterval(function(){sl[k].classList.remove('on');k=(k+1)%sl.length;sl[k].classList.add('on')},5200)}
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+  e.target.querySelectorAll('[data-count]').forEach(count)}})},{threshold:.12}):null;
+d.querySelectorAll('.rv').forEach(function(el){if(io&&!rm)io.observe(el);else{el.classList.add('in');el.querySelectorAll('[data-count]').forEach(function(c){c.textContent=c.dataset.fmt||c.dataset.count})}});
+function count(c){if(c.done)return;c.done=1;var t=+c.dataset.count,s=+(c.dataset.from||0),pre=c.dataset.pre||'',suf=c.dataset.suf||'',sep=c.dataset.sep==='1',t0=null,dur=1400;
+ function f(n){n=Math.round(n);return pre+(sep?n.toLocaleString('en-US'):n)+suf}
+ function st(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3);c.textContent=f(s+(t-s)*e);if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+d.querySelectorAll('.rail').forEach(function(r){var dots=r.parentNode.querySelector('.dots');if(!dots)return;var n=r.children.length;for(var i=0;i<n;i++)dots.appendChild(d.createElement('i'));
+ function up(){var w=r.children[0].getBoundingClientRect().width+14,k=Math.round(r.scrollLeft/w);[].forEach.call(dots.children,function(x,j){x.classList.toggle('on',j===Math.min(k,n-1))})}
+ r.addEventListener('scroll',up,{passive:true});up()});
+d.querySelectorAll('form.request').forEach(function(f){var pr=f.querySelectorAll('.progress i');
+ f.addEventListener('change',function(){var filled=[].filter.call(f.querySelectorAll('[data-step]'),function(x){return x.type==='radio'?f.querySelector('[name="'+x.name+'"]:checked'):x.value.trim()}).length;
+  pr.forEach(function(p,i){p.classList.toggle('on',i<Math.max(1,Math.ceil(filled/2)))})});
+ f.addEventListener('submit',function(e){e.preventDefault();var n=f.querySelector('.form-note');n.textContent=f.dataset.msg;n.classList.add('done')})});
+/* impact layer */
+var data=window.IMPACT||[];if(!data.length)return;
+var pill=d.createElement('button');pill.className='imp-pill';pill.type='button';pill.setAttribute('aria-expanded','false');
+pill.innerHTML='<span class="spark">✦</span><span>See what changed <em>('+data.length+')</em></span>';b.appendChild(pill);
+var sh=d.createElement('div');sh.className='imp-sheet';sh.setAttribute('role','dialog');sh.setAttribute('aria-label','What changed and why');
+var list=data.map(function(x,i){return '<button class="imp-item" type="button" data-go="'+x.id+'"><span class="num">'+(i+1)+'</span><span><b>'+x.t+'</b><dl><span class="row"><dt>Today</dt><dd>'+x.today+'</dd></span><span class="row"><dt>Now</dt><dd>'+x.now+'</dd></span><span class="row why"><dt>Why it matters</dt><dd>'+x.why+'</dd></span></dl><span class="go">Show me →</span></span></button>'}).join('');
+sh.innerHTML='<header><div class="grab"></div><h2><span>✦</span> What changed, and why it matters</h2><p>Each change is built from what is already on your website. Tap one to see it on the page.</p><button class="x" type="button" aria-label="Close">✕</button></header><div class="imp-list">'+list+'</div><div class="imp-foot">Sparkit preview notes. Your visitors would not see this panel.</div>';
+b.appendChild(sh);
+data.forEach(function(x,i){var el=d.getElementById(x.id);if(!el)return;el.setAttribute('data-impact','');var bd=d.createElement('button');bd.type='button';bd.className='imp-badge';bd.textContent=i+1;bd.setAttribute('aria-label','Change '+(i+1)+': '+x.t);
+ bd.addEventListener('click',function(e){e.preventDefault();openS(i)});el.appendChild(bd)});
+function openS(i){b.classList.add('imp-on');sh.classList.add('open');pill.setAttribute('aria-expanded','true');if(i!=null){var it=sh.querySelectorAll('.imp-item')[i];it&&it.scrollIntoView({block:'nearest'})}}
+function closeS(){sh.classList.remove('open');pill.setAttribute('aria-expanded','false')}
+pill.addEventListener('click',function(){if(sh.classList.contains('open')){closeS();b.classList.remove('imp-on')}else openS()});
+sh.querySelector('.x').addEventListener('click',function(){closeS();b.classList.remove('imp-on')});
+sh.querySelectorAll('.imp-item').forEach(function(it){it.addEventListener('click',function(){var el=d.getElementById(it.dataset.go);closeS();if(!el)return;
+ el.scrollIntoView({behavior:rm?'auto':'smooth',block:'center'});el.classList.remove('imp-flash');void el.offsetWidth;el.classList.add('imp-flash')})});
+if(!sessionStorage.getItem('impHint')){var tt=d.createElement('div');tt.className='imp-toast';tt.textContent='Tap ✦ to see what changed from your current site, and why.';b.appendChild(tt);
+ setTimeout(function(){tt.classList.add('show')},1600);setTimeout(function(){tt.classList.remove('show')},7600);sessionStorage.setItem('impHint','1')}
+})();
 </script>
 </body>
 </html>
